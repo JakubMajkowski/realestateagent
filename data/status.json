@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T22:10:17.966280Z",
+ "at": "2026-11-29T16:59:38.119454Z",
  "sources": {
   "gratka": {
    "requests": [
@@ -16,10 +16,10 @@
     {
      "url": "https://www.morizon.pl/do-wynajecia/mieszkania/gdynia/?ps%5Bnumber_of_rooms_from%5D=3&ps%5Bnumber_of_rooms_to%5D=3&ps%5Bprice_to%5D=3500",
      "http": 200,
-     "bytes": 1003353
+     "bytes": 1003765
     }
    ],
-   "links": 70
+   "links": 71
   },
   "trojmiasto": {
    "requests": [
