@@ -1,23 +1,25 @@
 {
- "at": "2026-12-02T13:09:10.833950Z",
+ "at": "2026-12-03T10:22:14.547074Z",
  "sources": {
   "gratka": {
    "requests": [
     {
      "url": "https://gratka.pl/nieruchomosci/mieszkania/gdynia/wynajem?liczba-pokoi:min=3&liczba-pokoi:max=3&cena-calkowita:max=3500",
-     "error": "HTTPSConnectionPool(host='gratka.pl', port=443): Read timed out. (read timeout=30)"
+     "http": 200,
+     "bytes": 1010619
     }
    ],
-   "links": 0
+   "links": 79
   },
   "morizon": {
    "requests": [
     {
      "url": "https://www.morizon.pl/do-wynajecia/mieszkania/gdynia/?ps%5Bnumber_of_rooms_from%5D=3&ps%5Bnumber_of_rooms_to%5D=3&ps%5Bprice_to%5D=3500",
-     "error": "HTTPSConnectionPool(host='www.morizon.pl', port=443): Read timed out. (read timeout=30)"
+     "http": 200,
+     "bytes": 1008586
     }
    ],
-   "links": 0
+   "links": 76
   },
   "trojmiasto": {
    "requests": [
