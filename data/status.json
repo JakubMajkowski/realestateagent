@@ -1,32 +1,32 @@
 {
- "at": "2026-12-06T22:24:03.139776Z",
+ "at": "2026-12-07T21:58:45.767996Z",
  "sources": {
   "gratka": {
    "requests": [
     {
      "url": "https://gratka.pl/nieruchomosci/mieszkania/gdynia/wynajem?liczba-pokoi:min=3&liczba-pokoi:max=3&cena-calkowita:max=3500",
      "http": 200,
-     "bytes": 1012243
+     "bytes": 1011328
     }
    ],
-   "links": 82
+   "links": 83
   },
   "morizon": {
    "requests": [
     {
      "url": "https://www.morizon.pl/do-wynajecia/mieszkania/gdynia/?ps%5Bnumber_of_rooms_from%5D=3&ps%5Bnumber_of_rooms_to%5D=3&ps%5Bprice_to%5D=3500",
      "http": 200,
-     "bytes": 1016144
+     "bytes": 1015291
     }
    ],
-   "links": 81
+   "links": 82
   },
   "trojmiasto": {
    "requests": [
     {
      "url": "https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/mieszkanie/gdynia/ai,3_3,ri,_3500.html",
      "http": 403,
-     "bytes": 5619
+     "bytes": 5630
     }
    ],
    "links": 0

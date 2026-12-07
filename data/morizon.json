@@ -36,12 +36,6 @@
   "img": ""
  },
  {
-  "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-gdynia-srodmiescie-jerzego-waszyngtona-44m2-mzn2048118848",
-  "text": "Gdynia Śródmieście | 3 pokoje, 44 m2 | Po remoncie 44 m² 3 100 zł Jerzego Waszyngtona, Śródmieście, Gdynia, pomorskie",
-  "context": "Gdynia Śródmieście | 3 pokoje, 44 m2 | Po remoncie 44 m² 3 100 zł Jerzego Waszyngtona, Śródmieście, Gdynia, pomorskie 1/17 17 Gdynia Śródmieście | 3 pokoje, 44 m2 | Po remoncie Jerzego Waszyngtona, Śródmieście, Gdynia, pomorskie 3 100 zł 70 zł/m² 44 m² 3 pokoje piętro 2/10 Zobacz opis Gdynia Śródmieście | 3 pokoje, 44 m2 | Po remoncie Do wynajęcia w pełni wyposażone, po remoncie mieszkanie w ciche",
-  "img": ""
- },
- {
   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-gdynia-dzialki-lesne-warszawska-80m2-mzn2048083978",
   "text": "Mieszkanie 3 - pokojowe Gdynia Działki Leśne Warszawska 80 m2 80 m² 2 700 zł Warszawska, Działki Leśne, Gdynia, pomorskie",
   "context": "Mieszkanie 3 - pokojowe Gdynia Działki Leśne Warszawska 80 m2 80 m² 2 700 zł Warszawska, Działki Leśne, Gdynia, pomorskie 1/13 13 Plan Mieszkanie 3 - pokojowe Gdynia Działki Leśne Warszawska 80 m2 Warszawska, Działki Leśne, Gdynia, pomorskie 2 700 zł 34 zł/m² 80 m² 3 pokoje piętro 3/3 Zobacz opis Mieszkanie 3 - pokojowe Gdynia Działki Leśne Warszawska 80 m2 Oferujemy do wynajęcia obszerne, wygodne",
@@ -153,6 +147,12 @@
   "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-gdynia-srodmiescie-antoniego-hryniewickiego-82m2-mzn2048207186",
   "text": "Sea Towers, wyjątkowy adres! 82 m² 3 500 zł Antoniego Hryniewickiego, Śródmieście, Gdynia, pomorskie",
   "context": "Sea Towers, wyjątkowy adres! 82 m² 3 500 zł Antoniego Hryniewickiego, Śródmieście, Gdynia, pomorskie 1/24 24 Sea Towers, wyjątkowy adres! Antoniego Hryniewickiego, Śródmieście, Gdynia, pomorskie 3 500 zł 43 zł/m² 82 m² 3 pokoje piętro 6 Zobacz opis Sea Towers, wyjątkowy adres! SEA TOWERS - apartament z dwiema loggiami i widokiem na morze Najem Okazjonalny LOKALIZACJA: Sea Towers to adres, który tr",
+  "img": ""
+ },
+ {
+  "url": "https://www.morizon.pl/oferta/wynajem-mieszkanie-gdynia-baranauskasa-71m2-mzn2048145175",
+  "text": "PRZESTRONNE MIESZKANIE W GDYNI DO WYNAJĘCIA 71 m² 3 500 zł Gdynia, pomorskie",
+  "context": "PRZESTRONNE MIESZKANIE W GDYNI DO WYNAJĘCIA 71 m² 3 500 zł Gdynia, pomorskie 1/14 14 PRZESTRONNE MIESZKANIE W GDYNI DO WYNAJĘCIA Gdynia, pomorskie 3 500 zł 49 zł/m² 71 m² 3 pokoje piętro 1/3 Zobacz opis PRZESTRONNE MIESZKANIE W GDYNI DO WYNAJĘCIA NAJEM OKAZJONALNY Do wynajęcia przestronne mieszkanie 71,61 m2 skadające się z salonu, otwaretej kuchni, 2 sypialni, łazienki z WC, balkonu. Do lokalu pr",
   "img": ""
  },
  {
@@ -320,169 +320,175 @@
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/gdansk/",
   "text": "Gdańsk - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/sopot/",
   "text": "Sopot - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/wejherowski/miasto-rumia/",
   "text": "Rumia - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/slupsk/",
   "text": "Słupsk - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/starogardzki/miasto-starogard-gdanski/",
   "text": "Starogard Gdański - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/wejherowski/miasto-reda/",
   "text": "Reda - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/gdanski/miasto-pruszcz-gdanski/",
   "text": "Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
-  "img": ""
- },
- {
-  "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/tczewski/miasto-tczew/",
-  "text": "Tczew - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/kwidzynski/miasto-kwidzyn/",
   "text": "Kwidzyn - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
+  "img": ""
+ },
+ {
+  "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/tczewski/miasto-tczew/",
+  "text": "Tczew - mieszkania na wynajem - 3-pokojowe",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/wejherowski/miasto-wejherowo/",
   "text": "Wejherowo - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/gdanski/gmina-kolbudy/kowale/",
   "text": "Kowale - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/koscierski/miasto-koscierzyna/",
   "text": "Kościerzyna - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/pucki/gmina-kosakowo/mechelinki/",
   "text": "Mechelinki - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/malborski/miasto-malbork/",
   "text": "Malbork - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/pucki/miasto-puck/",
   "text": "Puck - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/slupski/miasto-ustka/",
   "text": "Ustka - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
-  "img": ""
- },
- {
-  "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/leborski/miasto-lebork/",
-  "text": "Lębork - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
-  "img": ""
- },
- {
-  "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/gdanski/gmina-pruszcz-gdanski/rotmanka/",
-  "text": "Rotmanka - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/gdanski/gmina-pruszcz-gdanski/borkowo/",
   "text": "Borkowo - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
+  "img": ""
+ },
+ {
+  "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/leborski/miasto-lebork/",
+  "text": "Lębork - mieszkania na wynajem - 3-pokojowe",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
+  "img": ""
+ },
+ {
+  "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/gdanski/gmina-pruszcz-gdanski/rotmanka/",
+  "text": "Rotmanka - mieszkania na wynajem - 3-pokojowe",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
+  "img": ""
+ },
+ {
+  "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/kartuski/gmina-zukowo/banino/",
+  "text": "Banino - mieszkania na wynajem - 3-pokojowe",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/chojnicki/miasto-chojnice/",
   "text": "Chojnice - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/czluchowski/miasto-czluchow/",
   "text": "Człuchów - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/gdanski/gmina-pruszcz-gdanski/juszkowo/",
   "text": "Juszkowo - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/kartuski/miasto-kartuzy/",
   "text": "Kartuzy - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/pucki/gmina-krokowa/lisewo/",
   "text": "Lisewo - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/tczewski/miasto-pelplin/",
   "text": "Pelplin - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/pucki/gmina-kosakowo/pogorze/",
   "text": "Pogórze - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/gdanski/gmina-pruszcz-gdanski/wislinka/",
   "text": "Wiślinka - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  },
  {
   "url": "https://www.morizon.pl/do-wynajecia/mieszkania/3-pokojowe/pucki/miasto-wladyslawowo/",
   "text": "Władysławowo - mieszkania na wynajem - 3-pokojowe",
-  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem -",
+  "context": "Gdańsk - mieszkania na wynajem - 3-pokojowe Sopot - mieszkania na wynajem - 3-pokojowe Rumia - mieszkania na wynajem - 3-pokojowe Słupsk - mieszkania na wynajem - 3-pokojowe Starogard Gdański - mieszkania na wynajem - 3-pokojowe Reda - mieszkania na wynajem - 3-pokojowe Pruszcz Gdański - mieszkania na wynajem - 3-pokojowe Kwidzyn - mieszkania na wynajem - 3-pokojowe Tczew - mieszkania na wynajem -",
   "img": ""
  }
 ]
