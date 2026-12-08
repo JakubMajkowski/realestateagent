@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07T21:58:45.767996Z",
+ "at": "2026-12-08T04:28:47.008809Z",
  "sources": {
   "gratka": {
    "requests": [
@@ -16,7 +16,7 @@
     {
      "url": "https://www.morizon.pl/do-wynajecia/mieszkania/gdynia/?ps%5Bnumber_of_rooms_from%5D=3&ps%5Bnumber_of_rooms_to%5D=3&ps%5Bprice_to%5D=3500",
      "http": 200,
-     "bytes": 1015291
+     "bytes": 1015386
     }
    ],
    "links": 82
@@ -26,7 +26,7 @@
     {
      "url": "https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/mieszkanie/gdynia/ai,3_3,ri,_3500.html",
      "http": 403,
-     "bytes": 5630
+     "bytes": 5614
     }
    ],
    "links": 0
