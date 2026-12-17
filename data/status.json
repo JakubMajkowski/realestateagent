@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T15:12:14.859112Z",
+ "at": "2026-12-17T19:47:35.918456Z",
  "sources": {
   "gratka": {
    "requests": [
@@ -26,7 +26,7 @@
     {
      "url": "https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/mieszkanie/gdynia/ai,3_3,ri,_3500.html",
      "http": 403,
-     "bytes": 5623
+     "bytes": 5617
     }
    ],
    "links": 0
