@@ -1,12 +1,12 @@
 {
- "at": "2026-12-26T14:59:08.452338Z",
+ "at": "2026-12-26T19:28:15.379924Z",
  "sources": {
   "gratka": {
    "requests": [
     {
      "url": "https://gratka.pl/nieruchomosci/mieszkania/gdynia/wynajem?liczba-pokoi:min=3&liczba-pokoi:max=3&cena-calkowita:max=3500",
      "http": 200,
-     "bytes": 1118078
+     "bytes": 1117982
     }
    ],
    "links": 81
@@ -26,7 +26,7 @@
     {
      "url": "https://ogloszenia.trojmiasto.pl/nieruchomosci-mam-do-wynajecia/mieszkanie/gdynia/ai,3_3,ri,_3500.html",
      "http": 403,
-     "bytes": 5625
+     "bytes": 5613
     }
    ],
    "links": 0
